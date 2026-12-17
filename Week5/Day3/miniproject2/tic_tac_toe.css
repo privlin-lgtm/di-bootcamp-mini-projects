@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+.container {
+  max-width: 460px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+h1 {
+  margin-top: 0;
+}
+.controls {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.control-group p {
+  margin: 0 0 8px;
+  font-weight: bold;
+}
+.option-btn {
+  margin: 0 4px;
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #f8fafc;
+}
+.option-btn.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+.status {
+  min-height: 24px;
+  margin: 12px 0;
+  font-weight: bold;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.cell {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.cell:disabled {
+  cursor: default;
+}
+.restart {
+  margin-top: 14px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #16a34a;
+  color: #fff;
+}
+.hidden {
+  display: none;
+}

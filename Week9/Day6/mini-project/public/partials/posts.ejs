@@ -1,0 +1,24 @@
+<div class="container my-4">
+  <% if (posts && posts.length) { %>
+    <% posts.forEach(function (post) { %>
+      <div class="card post-card">
+        <div class="card-body">
+          <h5 class="card-title">
+            <a href="<%= post.link %>" target="_blank" rel="noopener">
+              <%= post.title %>
+            </a>
+          </h5>
+          <h6 class="card-subtitle mb-2 text-muted">
+            <%= post.pubDate %> &middot; <%= post.creator %>
+          </h6>
+          <p class="card-text">
+            <span class="badge bg-secondary"><%= post.categories && post.categories.join(", ") %></span>
+          </p>
+          <p class="card-text"><%= post.contentSnippet %></p>
+        </div>
+      </div>
+    <% }) %>
+  <% } else { %>
+    <p class="text-muted">No posts to display.</p>
+  <% } %>
+</div>

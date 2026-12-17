@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  color: #d7f8ff;
+  background:
+    radial-gradient(circle at top, rgba(90, 123, 255, 0.45), transparent 45%),
+    linear-gradient(180deg, #10182f 0%, #040914 100%);
+}
+
+.app {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-family: "Big Shoulders Display", sans-serif;
+  font-size: clamp(2.2rem, 7vw, 4.3rem);
+  letter-spacing: 0.08em;
+  color: #9df7ff;
+}
+
+.search-box {
+  width: min(440px, 100%);
+  border: 1px solid #3ec9db;
+  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: #e6fbff;
+  background: rgba(7, 26, 40, 0.75);
+  outline: none;
+}
+
+.robots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.robot-card {
+  border: 1px solid rgba(112, 235, 255, 0.2);
+  border-radius: 16px;
+  padding: 1rem;
+  text-align: center;
+  background: linear-gradient(
+    145deg,
+    rgba(20, 55, 81, 0.92),
+    rgba(14, 40, 63, 0.92)
+  );
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.robot-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(150, 245, 255, 0.55);
+}
+
+.robot-card img {
+  width: 150px;
+  height: 150px;
+}
+.robot-name {
+  margin: 0.85rem 0 0.25rem;
+  font-size: 1.1rem;
+}
+.robot-email {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #b5ebf3;
+}

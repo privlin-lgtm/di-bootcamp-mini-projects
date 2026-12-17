@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drum Kit</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    
+    .container {
+      text-align: center;
+    }
+    
+    h1 {
+      color: white;
+      margin-bottom: 20px;
+      font-size: 3em;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    
+    .instructions {
+      color: #f0f0f0;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    
+    .drum-kit {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    
+    .drum {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border: 3px solid white;
+      border-radius: 10px;
+      padding: 30px;
+      font-size: 40px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.1s;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 120px;
+    }
+    
+    .drum:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    }
+    
+    .drum:active,
+    .drum.active {
+      transform: translateY(0);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    }
+    
+    .drum-key {
+      font-size: 24px;
+      margin-top: 8px;
+      opacity: 0.8;
+    }
+    
+    .drum-name {
+      font-size: 12px;
+      opacity: 0.7;
+      margin-top: 5px;
+    }
+    
+    .footer {
+      color: #f0f0f0;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+    
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+      
+      .drum {
+        padding: 20px;
+        min-height: 100px;
+        font-size: 30px;
+      }
+      
+      .drum-kit {
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🥁 Drum Kit</h1>
+    
+    <div class="instructions">
+      <p>Click the drums or press the keys on your keyboard to play!</p>
+    </div>
+    
+    <div class="drum-kit" id="drumKit">
+      <!-- Drums will be created by JavaScript -->
+    </div>
+    
+    <div class="footer">
+      <p>🎵 Have fun making music! 🎵</p>
+    </div>
+  </div>
+
+  <!-- Audio elements -->
+  <audio id="drum-A" src="https://www.soundjay.com/misc/kick-1.mp3"></audio>
+  <audio id="drum-S" src="https://www.soundjay.com/misc/drum-snare.mp3"></audio>
+  <audio id="drum-D" src="https://www.soundjay.com/misc/tom-hi.mp3"></audio>
+  <audio id="drum-F" src="https://www.soundjay.com/misc/tom-mid.mp3"></audio>
+  <audio id="drum-G" src="https://www.soundjay.com/misc/tom-low.mp3"></audio>
+  <audio id="drum-H" src="https://www.soundjay.com/misc/cymbal-hi.mp3"></audio>
+  <audio id="drum-J" src="https://www.soundjay.com/misc/cymbal-ride.mp3"></audio>
+  <audio id="drum-K" src="https://www.soundjay.com/misc/percussion-reverse.mp3"></audio>
+  <audio id="drum-L" src="https://www.soundjay.com/misc/beep-beep.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

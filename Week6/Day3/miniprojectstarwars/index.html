@@ -1,0 +1,34 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Wars Character Viewer</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Star Wars Character Viewer</h1>
+
+      <button id="random-btn">Find Someone</button>
+
+      <section id="card" class="card">
+        <div id="status" class="status"></div>
+        <div id="content" class="content hidden">
+          <h2 id="name"></h2>
+          <p><strong>Height:</strong> <span id="height"></span></p>
+          <p><strong>Gender:</strong> <span id="gender"></span></p>
+          <p><strong>Birth Year:</strong> <span id="birth-year"></span></p>
+          <p><strong>Home World:</strong> <span id="home-world"></span></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

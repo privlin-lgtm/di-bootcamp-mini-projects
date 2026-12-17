@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Tic Tac Toe</title>
+    <link rel="stylesheet" href="tic_tac_toe.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>AI Tic Tac Toe</h1>
+      <section class="controls">
+        <div class="control-group">
+          <p>Choose your symbol:</p>
+          <button id="choose-x" class="option-btn">Play as X</button>
+          <button id="choose-o" class="option-btn">Play as O</button>
+        </div>
+        <div class="control-group">
+          <p>Choose level:</p>
+          <button id="level-easy" class="option-btn active">Easy</button>
+          <button id="level-hard" class="option-btn">Hard</button>
+        </div>
+      </section>
+      <p id="status" class="status">Choose your symbol to start.</p>
+      <section id="board" class="board" aria-label="Tic Tac Toe board">
+        <button
+          class="cell"
+          id="cell-0"
+          data-index="0"
+          aria-label="Cell 1"
+        ></button>
+        <button
+          class="cell"
+          id="cell-1"
+          data-index="1"
+          aria-label="Cell 2"
+        ></button>
+        <button
+          class="cell"
+          id="cell-2"
+          data-index="2"
+          aria-label="Cell 3"
+        ></button>
+        <button
+          class="cell"
+          id="cell-3"
+          data-index="3"
+          aria-label="Cell 4"
+        ></button>
+        <button
+          class="cell"
+          id="cell-4"
+          data-index="4"
+          aria-label="Cell 5"
+        ></button>
+        <button
+          class="cell"
+          id="cell-5"
+          data-index="5"
+          aria-label="Cell 6"
+        ></button>
+        <button
+          class="cell"
+          id="cell-6"
+          data-index="6"
+          aria-label="Cell 7"
+        ></button>
+        <button
+          class="cell"
+          id="cell-7"
+          data-index="7"
+          aria-label="Cell 8"
+        ></button>
+        <button
+          class="cell"
+          id="cell-8"
+          data-index="8"
+          aria-label="Cell 9"
+        ></button>
+      </section>
+      <button id="restart-btn" class="restart hidden">Restart Game</button>
+    </main>
+    <script src="tic_tac_toe.js"></script>
+  </body>
+</html>

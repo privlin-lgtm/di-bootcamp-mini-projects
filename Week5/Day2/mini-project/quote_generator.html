@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.4;
+      }
+      section {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 1rem;
+        min-height: 120px;
+        margin-bottom: 1rem;
+      }
+      form {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 1rem;
+        margin: 1rem 0;
+      }
+      input {
+        width: 100%;
+        margin: 0.25rem 0 0.75rem;
+        padding: 0.5rem;
+        box-sizing: border-box;
+      }
+      button {
+        margin: 0.25rem 0.25rem 0.25rem 0;
+        padding: 0.5rem 0.75rem;
+        cursor: pointer;
+      }
+      .muted {
+        color: #666;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Quote Generator</h1>
+    <section id="quoteSection"></section>
+    <button id="generateQuoteBtn" type="button">Generate Quote</button>
+    <div>
+      <button id="charWithSpacesBtn" type="button">
+        Characters (with spaces)
+      </button>
+      <button id="charWithoutSpacesBtn" type="button">
+        Characters (without spaces)
+      </button>
+      <button id="wordCountBtn" type="button">Word count</button>
+      <button id="likeBtn" type="button">Like</button>
+    </div>
+    <p id="quoteStats" class="muted"></p>
+    <form id="addQuoteForm">
+      <h2>Add a Quote</h2>
+      <label for="newQuoteInput">Quote</label>
+      <input id="newQuoteInput" name="quote" type="text" required />
+      <label for="newAuthorInput">Author</label>
+      <input id="newAuthorInput" name="author" type="text" required />
+      <button type="submit">Add Quote</button>
+    </form>
+    <form id="filterAuthorForm">
+      <h2>Filter by Author</h2>
+      <label for="filterAuthorInput">Author</label>
+      <input id="filterAuthorInput" name="author" type="text" required />
+      <button type="submit">Filter</button>
+    </form>
+    <div>
+      <button id="previousBtn" type="button">Previous</button>
+      <button id="nextBtn" type="button">Next</button>
+    </div>
+    <p id="filterInfo" class="muted"></p>
+    <script src="quote_generator.js"></script>
+  </body>
+</html>

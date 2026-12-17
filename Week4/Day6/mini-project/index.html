@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coloring Squares</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Coloring Squares</h1>
+      <p class="subtitle">Select a color and draw by clicking and dragging.</p>
+      <section>
+        <h2>Select a color</h2>
+        <div id="palette" class="palette" aria-label="Color palette"></div>
+        <p class="selected-color">
+          Selected:
+          <span id="selected-color-name"></span>
+          <span id="selected-color-preview" class="preview"></span>
+        </p>
+      </section>
+      <section>
+        <h2>Draw what you want</h2>
+        <div id="board" class="board" aria-label="Drawing board"></div>
+        <button id="clear-btn" type="button">Clear board</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
